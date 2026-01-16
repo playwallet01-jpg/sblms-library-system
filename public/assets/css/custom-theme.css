@@ -1,0 +1,736 @@
+/* Custom Blue and White Theme - Matching Logo Colors */
+
+:root {
+    --primary-blue: #4169E1;
+    --primary-blue-hover: #3457C9;
+    --primary-blue-dark: #2E4BB0;
+    --primary-blue-light: #E3EAFF;
+    --secondary-blue: #EEF2FF;
+    --white: #FFFFFF;
+    --text-dark: #2C3E50;
+    --border-color: #E0E6ED;
+}
+
+/* Override ALL purple/primary colors with blue */
+.bg-primary,
+.btn-primary,
+.badge-primary,
+.bg-label-primary {
+    background-color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+}
+
+.text-primary,
+.link-primary {
+    color: var(--primary-blue) !important;
+    color: var(--white) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: var(--primary-blue-dark) !important;
+    border-color: var(--primary-blue-dark) !important;
+}
+
+/* Badge Styles */
+.badge.bg-primary,
+.badge.bg-label-primary {
+    background-color: var(--primary-blue) !important;
+    color: var(--white) !important;
+}
+
+/* Text Colors */
+.text-primary {
+    color: var(--primary-blue) !important;
+}
+
+/* Card Headers */
+.card-header {
+    background-color: var(--white);
+    border-bottom: 2px solid var(--secondary-blue);
+}
+
+/* Sidebar Menu Active Items */
+.menu-item.active > .menu-link {
+    background-color: var(--secondary-blue) !important;
+    color: var(--primary-blue) !important;
+}
+
+.menu-item .menu-link:hover {
+    background-color: var(--secondary-blue) !important;
+}
+
+/* DataTables Buttons */
+.dt-button.btn-label-primary {
+    background-color: var(--secondary-blue) !important;
+    color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+}
+
+.dt-button.btn-primary {
+    background-color: var(--primary-blue) !important;
+    color: var(--white) !important;
+}
+
+/* Links */
+a {
+    color: var(--primary-blue);
+}
+
+a:hover {
+    color: var(--primary-blue-dark);
+}
+
+/* Form Controls Focus */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 0.2rem rgba(65, 105, 225, 0.25);
+}
+
+/* Navbar */
+.layout-navbar {
+    background-color: var(--white) !important;
+    border-bottom: 2px solid var(--secondary-blue);
+}
+
+/* Pagination */
+.pagination .page-item.active .page-link {
+    background-color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+}
+
+.pagination .page-link {
+    color: var(--primary-blue);
+}
+
+.pagination .page-link:hover {
+    background-color: var(--secondary-blue);
+    color: var(--primary-blue-dark);
+}
+
+/* Dropdown Items */
+.dropdown-item:hover,
+.dropdown-item:focus {
+    background-color: var(--secondary-blue);
+    color: var(--primary-blue);
+}
+
+/* Alert Primary */
+.alert-primary {
+    background-color: var(--secondary-blue);
+    border-color: var(--primary-blue);
+    color: var(--primary-blue-dark);
+}
+
+/* Progress Bar */
+.progress-bar {
+    background-color: var(--primary-blue);
+}
+
+/* Tabs */
+.nav-tabs .nav-link.active {
+    color: var(--primary-blue) !important;
+    border-bottom-color: var(--primary-blue) !important;
+}
+
+.nav-tabs .nav-link:hover {
+    color: var(--primary-blue-dark);
+}
+
+/* Notification Badge */
+.notification-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: #dc3545;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+/* Notification Dropdown */
+.notification-dropdown {
+    min-width: 350px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.notification-item {
+    padding: 12px;
+    border-bottom: 1px solid var(--light-gray);
+    transition: background-color 0.2s;
+}
+
+.notification-item:hover {
+    background-color: var(--secondary-blue);
+}
+
+.notification-item.unread {
+    background-color: #F8F9FF;
+    border-left: 3px solid var(--primary-blue);
+}
+
+.notification-title {
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 4px;
+}
+
+.notification-message {
+    font-size: 13px;
+    color: #6c757d;
+    margin-bottom: 4px;
+}
+
+.notification-time {
+    font-size: 11px;
+    color: #adb5bd;
+}
+
+/* Dashboard Cards */
+.dashboard-stat-card {
+    border-left: 4px solid var(--primary-blue);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.dashboard-stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(65, 105, 225, 0.2);
+}
+
+/* Room Reservation Calendar */
+.reservation-calendar .fc-button-primary {
+    background-color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+}
+
+.reservation-calendar .fc-button-primary:hover {
+    background-color: var(--primary-blue-hover) !important;
+}
+
+/* Additional comprehensive overrides for purple to blue conversion */
+
+/* Override all primary color variations */
+.btn-outline-primary {
+    color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus,
+.btn-outline-primary:active {
+    background-color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+    color: white !important;
+}
+
+/* List group items */
+.list-group-item-primary {
+    background-color: var(--primary-blue-light) !important;
+    color: var(--primary-blue) !important;
+}
+
+/* Table primary rows */
+.table-primary {
+    background-color: var(--primary-blue-light) !important;
+}
+
+/* Border primary */
+.border-primary {
+    border-color: var(--primary-blue) !important;
+}
+
+/* Avatar primary */
+.avatar.bg-primary,
+.avatar-initial.bg-primary {
+    background-color: var(--primary-blue) !important;
+}
+
+/* Timeline primary */
+.timeline-item-primary .timeline-indicator {
+    background-color: var(--primary-blue) !important;
+}
+
+/* Spinner primary */
+.spinner-border-primary {
+    color: var(--primary-blue) !important;
+}
+
+/* Select2 primary */
+.select2-container--default .select2-results__option--highlighted {
+    background-color: var(--primary-blue) !important;
+}
+
+/* Flatpickr primary */
+.flatpickr-day.selected,
+.flatpickr-day.selected:hover {
+    background-color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+}
+
+/* SweetAlert2 primary button */
+.swal2-styled.swal2-confirm {
+    background-color: var(--primary-blue) !important;
+}
+
+/* DataTables specific overrides */
+div.dataTables_wrapper div.dataTables_paginate ul.pagination .page-item.active .page-link {
+    background-color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+}
+
+.dataTables_wrapper .dataTables_length select:focus,
+.dataTables_wrapper .dataTables_filter input:focus {
+    border-color: var(--primary-blue) !important;
+}
+
+/* Menu theme overrides */
+.bg-menu-theme .menu-item.active > .menu-link,
+.bg-menu-theme .menu-item.open > .menu-link {
+    background-color: var(--primary-blue-light) !important;
+    color: var(--primary-blue) !important;
+}
+
+.bg-menu-theme .menu-item .menu-link:hover,
+.bg-menu-theme .menu-item .menu-link:focus {
+    background-color: var(--primary-blue-light) !important;
+    color: var(--primary-blue) !important;
+}
+
+.bg-menu-theme .menu-sub .menu-item.active > .menu-link {
+    color: var(--primary-blue) !important;
+}
+
+/* App brand logo hover */
+.app-brand .layout-menu-toggle:hover {
+    color: var(--primary-blue) !important;
+}
+
+/* Navbar notification badge */
+.badge-notifications {
+    background-color: #dc3545 !important;
+}
+
+/* Card actions */
+.card-header .btn-primary {
+    background-color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+}
+
+/* Modal primary buttons */
+.modal-footer .btn-primary {
+    background-color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+}
+
+/* Input group text primary */
+.input-group-text.bg-primary {
+    background-color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+}
+
+/* Offcanvas primary */
+.offcanvas-primary {
+    background-color: var(--primary-blue) !important;
+}
+
+/* Toast primary */
+.toast-primary {
+    background-color: var(--primary-blue) !important;
+}
+
+/* Accordion primary */
+.accordion-button:not(.collapsed) {
+    background-color: var(--primary-blue-light) !important;
+    color: var(--primary-blue) !important;
+}
+
+/* Breadcrumb active */
+.breadcrumb-item.active {
+    color: var(--primary-blue) !important;
+}
+
+/* Nav pills */
+.nav-pills .nav-link.active {
+    background-color: var(--primary-blue) !important;
+}
+
+/* Waves effect */
+.waves-effect.waves-light {
+    background-color: rgba(65, 105, 225, 0.2) !important;
+}
+
+/* Override any remaining purple (#696cff) colors */
+[style*="696cff"],
+[style*="#696cff"] {
+    color: var(--primary-blue) !important;
+    background-color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+}
+
+/* ========================================
+   ULTRA-AGGRESSIVE OVERRIDES FOR PURPLE THEME
+   These MUST override all default Vuexy purple colors
+   ======================================== */
+
+/* Force sidebar active state to blue */
+.layout-menu .menu-item.active > .menu-link,
+.layout-menu .menu-item.open > .menu-link,
+.bg-menu-theme .menu-item.active > .menu-link,
+.bg-menu-theme .menu-item.open > .menu-link {
+    background-color: var(--primary-blue-light) !important;
+    color: var(--primary-blue) !important;
+}
+
+/* Force sidebar hover to blue */
+.layout-menu .menu-link:hover,
+.layout-menu .menu-link:focus,
+.bg-menu-theme .menu-link:hover,
+.bg-menu-theme .menu-link:focus {
+    background-color: var(--primary-blue-light) !important;
+    color: var(--primary-blue) !important;
+}
+
+/* Force all badges to blue */
+.badge.bg-label-primary,
+span.badge.bg-label-primary,
+.badge-primary {
+    background-color: var(--primary-blue-light) !important;
+    color: var(--primary-blue) !important;
+}
+
+/* Force all primary buttons to blue */
+button.btn-primary,
+a.btn-primary,
+.btn.btn-primary,
+input[type="submit"].btn-primary {
+    background-color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+    color: white !important;
+}
+
+button.btn-primary:hover,
+a.btn-primary:hover,
+.btn.btn-primary:hover {
+    background-color: var(--primary-blue-hover) !important;
+    border-color: var(--primary-blue-hover) !important;
+}
+
+/* Force DataTables buttons to blue */
+.dt-button.btn-primary,
+.dt-buttons .btn-primary,
+.buttons-collection .btn-primary {
+    background-color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+}
+
+/* Force pagination to blue */
+.page-item.active .page-link,
+.pagination .page-item.active .page-link {
+    background-color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+    color: white !important;
+}
+
+/* Force all text-primary to blue */
+.text-primary,
+a.text-primary,
+span.text-primary {
+    color: var(--primary-blue) !important;
+}
+
+/* Force all bg-primary to blue */
+.bg-primary,
+div.bg-primary,
+span.bg-primary {
+    background-color: var(--primary-blue) !important;
+}
+
+/* Override Vuexy's default primary color variable if it exists */
+:root {
+    --bs-primary: #4169E1 !important;
+    --bs-primary-rgb: 65, 105, 225 !important;
+}
+
+/* Force menu sub-items active state */
+.menu-sub .menu-item.active > .menu-link {
+    color: var(--primary-blue) !important;
+    font-weight: 600;
+}
+
+/* Force form controls focus to blue */
+.form-control:focus,
+.form-select:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--primary-blue) !important;
+    box-shadow: 0 0 0 0.25rem rgba(65, 105, 225, 0.25) !important;
+}
+
+/* Force checkbox/radio checked state to blue */
+.form-check-input:checked,
+input[type="checkbox"]:checked,
+input[type="radio"]:checked {
+    background-color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+}
+
+/* Force links to blue */
+a:not(.btn):not(.dropdown-item) {
+    color: var(--primary-blue) !important;
+}
+
+a:not(.btn):not(.dropdown-item):hover {
+    color: var(--primary-blue-hover) !important;
+}
+
+/* Override any inline styles with purple */
+*[style*="background-color: rgb(105, 108, 255)"],
+*[style*="background-color:#696cff"],
+*[style*="color: rgb(105, 108, 255)"],
+*[style*="color:#696cff"] {
+    background-color: var(--primary-blue) !important;
+    color: var(--primary-blue) !important;
+}
+
+/* Force active menu indicator */
+.menu-item.active::before {
+    background-color: var(--primary-blue) !important;
+}
+
+/* Export button and other action buttons */
+.btn-label-primary {
+    color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+    background-color: var(--primary-blue-light) !important;
+}
+
+.btn-label-primary:hover {
+    background-color: var(--primary-blue) !important;
+    color: white !important;
+}
+
+/* ========================================
+   SIDEBAR THEME: ROYAL BLUE WITH WHITE TEXT
+   Active/clicked items have royal blue bg with white text
+   ======================================== */
+
+/* Sidebar background when active - ROYAL BLUE with WHITE TEXT */
+aside#layout-menu .menu-item.active,
+aside.layout-menu .menu-item.active,
+.layout-menu .menu-item.active,
+#layout-menu .menu-item.active {
+    background-color: #4169E1 !important;
+}
+
+/* Sidebar link when active - WHITE TEXT on ROYAL BLUE */
+aside#layout-menu .menu-item.active > .menu-link,
+aside.layout-menu .menu-item.active > .menu-link,
+.layout-menu .menu-item.active > .menu-link,
+#layout-menu .menu-item.active > .menu-link,
+.menu-item.active > a.menu-link {
+    background-color: #4169E1 !important;
+    color: #FFFFFF !important;
+}
+
+/* Active menu item text and icon - WHITE */
+.menu-item.active .menu-link,
+.menu-item.active .menu-link div,
+.menu-item.active .menu-link span,
+.menu-item.active .menu-icon,
+.menu-item.active .menu-link .menu-icon,
+.menu-item.active > .menu-link > .menu-icon {
+    color: #FFFFFF !important;
+}
+
+/* Sidebar link hover - lighter royal blue */
+aside#layout-menu .menu-link:hover,
+aside.layout-menu .menu-link:hover,
+.layout-menu .menu-link:hover,
+#layout-menu .menu-link:hover,
+a.menu-link:hover {
+    background-color: rgba(65, 105, 225, 0.15) !important;
+    color: #4169E1 !important;
+}
+
+/* Hover icon color */
+.menu-item:hover .menu-icon {
+    color: #4169E1 !important;
+}
+
+/* Normal menu link text - royal blue */
+.menu-link,
+a.menu-link,
+.menu-item .menu-link {
+    color: #4169E1 !important;
+}
+
+/* Normal menu icon - royal blue */
+.menu-icon {
+    color: #4169E1 !important;
+}
+
+/* Remove any purple background colors */
+.bg-menu-theme,
+aside.bg-menu-theme,
+.layout-menu.bg-menu-theme {
+    background-color: #fff !important;
+}
+
+/* Override inline styles that might have purple */
+.menu-item[style*="background"],
+.menu-link[style*="background"] {
+    background-color: transparent !important;
+}
+
+.menu-item.active[style*="background"],
+.menu-item.active .menu-link[style*="background"] {
+    background-color: #4169E1 !important;
+}
+
+/* Submenu active items */
+.menu-sub .menu-item.active > .menu-link {
+    background-color: #4169E1 !important;
+    color: #FFFFFF !important;
+}
+
+.menu-sub .menu-item.active .menu-icon {
+    color: #FFFFFF !important;
+}
+
+/* Ensure warning/info buttons are also blue on dashboard */
+.btn-warning,
+button.btn-warning,
+a.btn-warning {
+    background-color: #ffc107 !important;
+    border-color: #ffc107 !important;
+    color: #000 !important;
+}
+
+.btn-info,
+button.btn-info,
+a.btn-info {
+    background-color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+    color: white !important;
+}
+
+/* ========================================
+   FINAL FIX: FORCE ALL SIDEBAR TO ROYAL BLUE
+   Override ALL purple/blue-purple shades
+   ======================================== */
+
+/* Force ALL menu link text to royal blue */
+.menu-link,
+a.menu-link,
+.menu-item .menu-link,
+.menu-item > .menu-link,
+.layout-menu .menu-link,
+aside .menu-link {
+    color: #4169E1 !important;
+}
+
+/* Force menu link text on hover */
+.menu-link:hover,
+a.menu-link:hover,
+.menu-item:hover > .menu-link {
+    color: #4169E1 !important;
+}
+
+/* Force active menu item background to light royal blue */
+.menu-item.active,
+.menu-item.active > .menu-link,
+.menu-item.open > .menu-link {
+    background-color: #E8EBFF !important;
+    color: #4169E1 !important;
+}
+
+/* Force menu icons to royal blue */
+.menu-icon,
+.ti,
+.menu-item .menu-icon,
+.menu-link .menu-icon {
+    color: #4169E1 !important;
+}
+
+/* Force active menu icons */
+.menu-item.active .menu-icon,
+.menu-item:hover .menu-icon {
+    color: #4169E1 !important;
+}
+
+/* Override any blue-ish purple colors (common Vuexy colors) */
+/* #696cff, #7367f0, #5a67d8, etc. */
+*[style*="rgb(105, 108, 255)"],
+*[style*="#696cff"],
+*[style*="rgb(115, 103, 240)"],
+*[style*="#7367f0"],
+*[style*="rgb(90, 103, 216)"],
+*[style*="#5a67d8"] {
+    color: #4169E1 !important;
+    background-color: #4169E1 !important;
+}
+
+/* Force submenu items */
+.menu-sub .menu-item .menu-link,
+.menu-sub .menu-link {
+    color: #4169E1 !important;
+}
+
+.menu-sub .menu-item.active .menu-link,
+.menu-sub .menu-item:hover .menu-link {
+    color: #4169E1 !important;
+    background-color: #E8EBFF !important;
+}
+
+/* Force Dashboard text specifically */
+.menu-item .menu-link[href*="dashboard"],
+a[href*="dashboard"].menu-link {
+    color: #4169E1 !important;
+}
+
+/* Force all menu text divs */
+.menu-link div,
+.menu-link span {
+    color: inherit !important;
+}
+
+/* Remove any text-decoration on menu links */
+.menu-link,
+.menu-link:hover,
+.menu-link:focus {
+    text-decoration: none !important;
+}
+
+/* Force the exact royal blue on active state */
+.layout-menu .menu-item.active > .menu-link {
+    background-color: rgba(65, 105, 225, 0.12) !important;
+    color: #4169E1 !important;
+    font-weight: 500;
+}
+
+/* Override Bootstrap primary color globally */
+.text-primary,
+.link-primary,
+a.text-primary {
+    color: #4169E1 !important;
+}
+
+/* Force menu toggle icon */
+.layout-menu-toggle,
+.menu-toggle-icon {
+    color: #4169E1 !important;
+}
+
+/* Override Vuexy's CSS variables if they exist */
+.layout-menu,
+.bg-menu-theme {
+    --bs-primary: #4169E1 !important;
+    --bs-link-color: #4169E1 !important;
+    --bs-link-hover-color: #4A5ED2 !important;
+}
